@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-132327-9040-NotikShortestRealGolombRulersEightToTen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each $n\\in\\{8,9,10\\}$, is the set of all shortest normalized real $1$-separated rulers with $n$ marks exactly the set of all optimal normalized integer Golomb rulers with $n$ marks, viewed as real tuples? Thus each shortest real ruler must be an optimal integer ruler, and each optimal integer ruler must be a shortest real ruler.",
+          "title": "Notik’s question on shortest real Golomb rulers with eight, nine, and ten marks",
+          "value": "This classifies every real minimizer at the three sizes and determines whether allowing real marks adds any new optimal rulers."
+        },
+        "zh": {
+          "statement": "对每个 $n\\in\\{8,9,10\\}$，所有具有 $n$ 个刻度的归一化最短实数 $1$-分离尺，是否恰好就是所有具有 $n$ 个刻度的归一化最优整数 Golomb 尺（逐坐标视作实数）？也就是说，每把最短实数尺都应是最优整数尺，并且每把最优整数尺都应是最短实数尺。",
+          "title": "Notik 关于 8、9、10 个刻度的最短实数 Golomb 尺的问题",
+          "value": "这一结论刻画这三种规模下的全部实数最优尺，确定允许实数刻度是否会增加最优尺。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Esther Notik"
+        ],
+        "locator": "§10, third bullet (“Uniqueness for n = 8, 9, 10”), printed p. 8, PDF page 8",
+        "path": "README.md",
+        "prior_credit": "Esther Notik’s Theorem 1 proves the common minimum lengths 34, 44, and 55 and gives integer rulers attaining them. TrureTuring’s NotikMinimizers.result at the cited revision replays Notik’s lower-bound certificates and proves that every normalized real ruler attaining those lengths has integer marks. Every integer Golomb ruler satisfies real unit separation, so the witnesses and lower bounds also give the inclusion of all optimal integer rulers among the real minimizers.",
+        "revision": "e75998ac14d3dd45c3fda19a407e571a2c7a563a",
+        "sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6"
+      },
+      "state": "preparing",
+      "target_digest": "12b25a36bfc89c502f652e0e3c668c3c1217bd38789f7c5fbc65cf444a8d1fe7"
+    }
+  }
 }
