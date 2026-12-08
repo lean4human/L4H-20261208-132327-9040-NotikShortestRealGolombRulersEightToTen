@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Write the ordered marks as $0=x_1<x_2<\\cdots<x_n$ and put $d_{ij}=x_j-x_i$ for $i<j$. For a real $1$-separated ruler, require $d_{ij}\\ge 1$ for every $i<j$ and $|d_{ij}-d_{kl}|\\ge 1$ whenever $i<j$, $k<l$, and $(i,j)\\ne(k,l)$.",
+      "id": "real-unit-separation",
+      "lean_fragment": "(∀ i j, i < j → 1 ≤ x j - x i) ∧\n    (∀ i j a b, i < j → a < b → (i, j) ≠ (a, b) →\n      1 ≤ |(x j - x i) - (x b - x a)|)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For an integer Golomb ruler the marks are integers and the $d_{ij}$ are pairwise distinct.",
+      "id": "integer-rulers-and-embedding",
+      "lean_fragment": "z 0 = 0 ∧ StrictMono z ∧\n    (∀ i j a b, i < j → a < b → (i, j) ≠ (a, b) →\n      z j - z i ≠ z b - z a)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "In each class the length is $x_n$, and a ruler is shortest if its length is at most that of every ruler in that class with $n$ marks.",
+      "id": "global-minimality",
+      "lean_fragment": "∀ y, notikRealRuler y → x (Fin.last k) ≤ y (Fin.last k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each $n\\in\\{8,9,10\\}$, is the set of all shortest normalized real $1$-separated rulers with $n$ marks exactly the set of all optimal normalized integer Golomb rulers with $n$ marks, viewed as real tuples? Thus each shortest real ruler must be an optimal integer ruler, and each optimal integer ruler must be a shortest real ruler.",
+      "id": "minimizer-set-equality-8",
+      "lean_fragment": "notikRealMinimizers 7 = notikCastMarks '' notikIntegerMinimizers 7",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each $n\\in\\{8,9,10\\}$, is the set of all shortest normalized real $1$-separated rulers with $n$ marks exactly the set of all optimal normalized integer Golomb rulers with $n$ marks, viewed as real tuples? Thus each shortest real ruler must be an optimal integer ruler, and each optimal integer ruler must be a shortest real ruler.",
+      "id": "minimizer-set-equality-9",
+      "lean_fragment": "notikRealMinimizers 8 = notikCastMarks '' notikIntegerMinimizers 8",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each $n\\in\\{8,9,10\\}$, is the set of all shortest normalized real $1$-separated rulers with $n$ marks exactly the set of all optimal normalized integer Golomb rulers with $n$ marks, viewed as real tuples? Thus each shortest real ruler must be an optimal integer ruler, and each optimal integer ruler must be a shortest real ruler.",
+      "id": "minimizer-set-equality-10",
+      "lean_fragment": "notikRealMinimizers 9 = notikCastMarks '' notikIntegerMinimizers 9",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e75998ac14d3dd45c3fda19a407e571a2c7a563a",
+  "reading": {
+    "en": {
+      "contribution": "The proposition compares the complete minimizer sets at all three sizes. It includes every tied minimizer with both orientations and identifies the integer rulers by their coordinatewise real images.",
+      "credit": "Esther Notik posed the question in arXiv:2611.22656v1, §10, third bullet, p. 8, and proved the minimum lengths and gave integer witnesses in Theorem 1. TrureTuring’s NotikMinimizers.result at 6a8f937d37846efcc7c664305f7b5038f5239c57 replays Notik’s CC BY 4.0 lower-bound data from Zenodo v3 and verifies integrality at equality with additional Lean-checked certificates.",
+      "motivation": "Allowing real marks could enlarge the family of globally shortest rulers even when the minimum lengths agree. Notik asks whether that happens at eight, nine or ten marks.",
+      "statement": "For each $n\\in\\{8,9,10\\}$, is the set of all shortest normalized real $1$-separated rulers with $n$ marks exactly the set of all optimal normalized integer Golomb rulers with $n$ marks, viewed as real tuples? Thus each shortest real ruler must be an optimal integer ruler, and each optimal integer ruler must be a shortest real ruler.",
+      "title": "Notik’s question on shortest real Golomb rulers with eight, nine, and ten marks"
+    },
+    "zh": {
+      "contribution": "命题对三个规模分别比较全部实数最优尺与整数最优尺逐坐标嵌入后的像，包含每一个并列最优尺及其反向尺。",
+      "credit": "Esther Notik 在 arXiv:2611.22656v1 第 8 页第 10 节第三项提出此问，并在定理 1 证明最短长度及给出整数见证。TrureTuring 在提交 6a8f937d37846efcc7c664305f7b5038f5239c57 的 NotikMinimizers.result 重放 Notik 在 Zenodo 第 3 版以 CC BY 4.0 发布的下界数据，并用补充的 Lean 证书验证取等时的整数性。",
+      "motivation": "两类尺的最短长度相同，仍可能有额外的实数最优尺。Notik 询问 8、9、10 个刻度时是否会出现这种情况。",
+      "statement": "对每个 $n\\in\\{8,9,10\\}$，所有具有 $n$ 个刻度的归一化最短实数 $1$-分离尺，是否恰好就是所有具有 $n$ 个刻度的归一化最优整数 Golomb 尺（逐坐标视作实数）？也就是说，每把最短实数尺都应是最优整数尺，并且每把最优整数尺都应是最短实数尺。",
+      "title": "Notik 关于 8、9、10 个刻度的最短实数 Golomb 尺的问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-132327-9040-NotikShortestRealGolombRulersEightToTen",
+  "review_scope": {
+    "boundary_cases": "The bounds permit equality at separation 1 and permit ties in length. Reflection keeps the first mark at zero and preserves all distances up to relabelling.",
+    "correspondence": {
+      "conclusion": "For each of eight, nine and ten marks, the real minimizer set equals the image of the integer minimizer set.",
+      "correspondence": "The frozen English manuscript, production Chinese translation and Target.lean express the same sets and both inclusions. Three conjuncts at k = 7, 8 and 9 give the three mark counts.",
+      "definitions": "Definition 1 and the preceding integer definition on p. 1 specify the two ruler classes. The normalized first mark makes the last mark the length. Sets of normalized integer marks have unique increasing enumerations.",
+      "hypotheses": "Real rulers have unit lower bounds on distances and their pairwise separation. Integer rulers are strictly increasing and have pairwise distinct differences. Minimization uses all feasible rulers of the same size within each class.",
+      "reviewer": "site-review-AijRghELe5-V_A5AUWK5XlvBiLx4tZ1gu39q9Odc8Yk",
+      "scope": "The source question concerns global equality cases at the three stated sizes. The source also poses minimum-length questions across sizes and separate difference-order chamber questions.",
+      "source_statement": "Esther Notik, arXiv:2611.22656v1, §10, third bullet, printed and PDF p. 8. Uniqueness for n = 8, 9, 10: are the shortest real rulers again exactly the optimal integer rulers? The proofs of Theorem 1 give only the length."
+    },
+    "dependencies": "The frozen target imports Mathlib.Basic.Real.Basic, Mathlib.Data.Set.Operations and Mathlib.Order.Fin.Basic. Notik’s Definition 1 and Theorem 1 establish the source definitions and known lengths. The separate proof imports D5.S3.Combinatorics.Golomb.NotikMinimizers at the fixed upstream revision.",
+    "domains": "The mark index is Fin (k + 1). Coordinates are ℝ and ℤ. The pair tests use increasing index pairs, and the image maps each integer coordinate into ℝ.",
+    "nonvacuity": "Theorem 1 provides integer witnesses attaining 34, 44 and 55, and its universal real lower bounds also establish integer optimality at those same values.",
+    "preparer": "site-publication-e75998ac14d3dd45c3fda19a407e571a2c7a563a",
+    "reviewer": "site-review-AijRghELe5-V_A5AUWK5XlvBiLx4tZ1gu39q9Odc8Yk",
+    "source_sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6",
+    "target_digest": "12b25a36bfc89c502f652e0e3c668c3c1217bd38789f7c5fbc65cf444a8d1fe7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Esther Notik"
+    ],
+    "locator": "§10, third bullet (“Uniqueness for n = 8, 9, 10”), printed p. 8, PDF page 8",
+    "path": "README.md",
+    "prior_credit": "Esther Notik’s Theorem 1 proves the common minimum lengths 34, 44, and 55 and gives integer rulers attaining them. TrureTuring’s NotikMinimizers.result at the cited revision replays Notik’s lower-bound certificates and proves that every normalized real ruler attaining those lengths has integer marks. Every integer Golomb ruler satisfies real unit separation, so the witnesses and lower bounds also give the inclusion of all optimal integer rulers among the real minimizers.",
+    "revision": "e75998ac14d3dd45c3fda19a407e571a2c7a563a",
+    "sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6"
+  },
+  "source_digest": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6",
+  "sources": {
+    "README.md": {
+      "sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Set.Operations\nimport Mathlib.Order.Fin.Basic\n\n/-- A normalized real 1-separated ruler with k + 1 marks. -/\ndef notikRealRuler {k : ℕ} (x : Fin (k + 1) → ℝ) : Prop :=\n  x 0 = 0 ∧\n    (∀ i j, i < j → 1 ≤ x j - x i) ∧\n    (∀ i j a b, i < j → a < b → (i, j) ≠ (a, b) →\n      1 ≤ |(x j - x i) - (x b - x a)|)\n\n/-- A normalized integer Golomb ruler with k + 1 marks. -/\ndef notikIntegerRuler {k : ℕ} (z : Fin (k + 1) → ℤ) : Prop :=\n  z 0 = 0 ∧ StrictMono z ∧\n    (∀ i j a b, i < j → a < b → (i, j) ≠ (a, b) →\n      z j - z i ≠ z b - z a)\n\n/-- For normalized rulers, the last mark is the length. -/\ndef notikRealMinimizers (k : ℕ) : Set (Fin (k + 1) → ℝ) :=\n  {x | notikRealRuler x ∧\n    ∀ y, notikRealRuler y → x (Fin.last k) ≤ y (Fin.last k)}\n\ndef notikIntegerMinimizers (k : ℕ) : Set (Fin (k + 1) → ℤ) :=\n  {z | notikIntegerRuler z ∧\n    ∀ w, notikIntegerRuler w → z (Fin.last k) ≤ w (Fin.last k)}\n\ndef notikCastMarks {k : ℕ} (z : Fin (k + 1) → ℤ) : Fin (k + 1) → ℝ :=\n  fun i => (z i : ℝ)\n\n/-- Notik, arXiv:2611.22656v1, Section 10, third bullet, p. 8. -/\ndef wishpool_target_prop : Prop :=\n  notikRealMinimizers 7 = notikCastMarks '' notikIntegerMinimizers 7 ∧\n  notikRealMinimizers 8 = notikCastMarks '' notikIntegerMinimizers 8 ∧\n  notikRealMinimizers 9 = notikCastMarks '' notikIntegerMinimizers 9\n",
+    "state": "preparing",
+    "target_digest": "12b25a36bfc89c502f652e0e3c668c3c1217bd38789f7c5fbc65cf444a8d1fe7"
+  },
+  "target_id": "proposition"
+}

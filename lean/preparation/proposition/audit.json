@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A distance or separation exactly 1 is allowed. The exclusion concerns equal pairs of indices.",
+      "clause": "real-unit-separation",
+      "conclusion": "Membership in notikRealRuler is equivalent to Definition 1 with n = k + 1 and an index shift.",
+      "definitions": "Lines 6–10 use real tuples indexed by Fin (k + 1). The first mark x 0 is zero. Every increasing pair has positive distance, which implies strict increase.",
+      "dependencies": "Target.lean lines 1–10 use Mathlib real arithmetic, order and absolute value.",
+      "hypotheses": "The exact inequalities use weak comparison to 1 for distances and for the absolute difference of distances.",
+      "nonvacuity": "The integer rulers listed in Theorem 1 for the three sizes satisfy the real conditions by the integer spacing of their distinct positive distances.",
+      "quantifiers": "The distance bound covers every increasing index pair. The separation bound covers every two distinct increasing pairs, including pairs which share a mark.",
+      "scope_and_credit": "This is Notik’s real 1-separated model in §1, Definition 1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Adjacent marks may differ by one. Pairwise distinct positive integer differences are automatically unit-separated after casting.",
+      "clause": "integer-rulers-and-embedding",
+      "conclusion": "The integer class and its coordinatewise real interpretation agree with §1.",
+      "definitions": "Lines 13–16 specify normalized integer tuples. The unique increasing enumeration identifies these with Notik’s finite sets. The image uses the ordinary integer-to-real embedding.",
+      "dependencies": "StrictMono supplies order. The cast preserves subtraction and order, and any positive integer is at least one.",
+      "hypotheses": "The first coordinate is zero, every later coordinate is larger, and two different increasing pairs have different differences.",
+      "nonvacuity": "Theorem 1 exhibits feasible tuples beginning at zero and ending at 34, 44 and 55.",
+      "quantifiers": "StrictMono and the distance condition range over the full finite index type. The cast in lines 27–28 applies to every coordinate.",
+      "scope_and_credit": "The integer Golomb ruler definition and its inclusion in the real feasible class both appear on p. 1 of Notik’s preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Reflection sends the ordered marks to x_n − x_{n+1−i}, preserves the distance multiset and length, and gives another admissible tuple.",
+      "clause": "global-minimality",
+      "conclusion": "Membership means the tuple attains the global minimum in its class. Every tie stays in the minimizer set.",
+      "definitions": "Lines 19–25 define the two sets using feasibility and universal comparison of the final mark. The first mark is zero, so the final mark is the full length.",
+      "dependencies": "The two set predicates use Fin.last k and the real or integer ruler predicate. Reflection invariance is discussed in Notik’s Lemma 4.",
+      "hypotheses": "The competing tuple is feasible in its class. There is no restriction to a difference-order chamber or to a chosen orientation.",
+      "nonvacuity": "Notik’s Theorem 1 gives an attained common minimum for each size. Lemma 1 also proves attainment of the real infimum.",
+      "quantifiers": "Each feasible tuple is compared with every feasible tuple of the same size and in the same real or integer class.",
+      "scope_and_credit": "Notik’s Theorem 1, p. 3, proves the common lengths. The §10 question concerns all equality cases.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The set comparison includes all ties and both reflected orientations.",
+      "clause": "minimizer-set-equality-8",
+      "conclusion": "The corresponding conjunct states that the entire real minimizer set for 8 marks equals the image of the entire integer minimizer set.",
+      "definitions": "Fin (7 + 1) has 8 indices. The right-hand set is the image of the integer minimizers under the coordinatewise cast.",
+      "dependencies": "The frozen conjunct uses the two minimizer predicates and notikCastMarks. At the pinned TrureTuring revision, MinimumAt 7 34 supplies integer attainment, a universal real lower bound and integrality at equality.",
+      "hypotheses": "The hypotheses are exactly normalization, feasibility and global minimality in the respective class.",
+      "nonvacuity": "Theorem 1 gives the common length 34 and an integer ruler realizing it.",
+      "quantifiers": "Both sets range over all normalized feasible tuples of exactly 8 marks. Set equality gives both inclusions for every tuple.",
+      "scope_and_credit": "This is the 8-mark part of Notik’s §10 third bullet, p. 8. The open question is recorded as posed in v1. TrureTuring’s pinned result supplies the later equality-case proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The set comparison includes all ties and both reflected orientations.",
+      "clause": "minimizer-set-equality-9",
+      "conclusion": "The corresponding conjunct states that the entire real minimizer set for 9 marks equals the image of the entire integer minimizer set.",
+      "definitions": "Fin (8 + 1) has 9 indices. The right-hand set is the image of the integer minimizers under the coordinatewise cast.",
+      "dependencies": "The frozen conjunct uses the two minimizer predicates and notikCastMarks. At the pinned TrureTuring revision, MinimumAt 8 44 supplies integer attainment, a universal real lower bound and integrality at equality.",
+      "hypotheses": "The hypotheses are exactly normalization, feasibility and global minimality in the respective class.",
+      "nonvacuity": "Theorem 1 gives the common length 44 and an integer ruler realizing it.",
+      "quantifiers": "Both sets range over all normalized feasible tuples of exactly 9 marks. Set equality gives both inclusions for every tuple.",
+      "scope_and_credit": "This is the 9-mark part of Notik’s §10 third bullet, p. 8. The open question is recorded as posed in v1. TrureTuring’s pinned result supplies the later equality-case proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The set comparison includes all ties and both reflected orientations.",
+      "clause": "minimizer-set-equality-10",
+      "conclusion": "The corresponding conjunct states that the entire real minimizer set for 10 marks equals the image of the entire integer minimizer set.",
+      "definitions": "Fin (9 + 1) has 10 indices. The right-hand set is the image of the integer minimizers under the coordinatewise cast.",
+      "dependencies": "The frozen conjunct uses the two minimizer predicates and notikCastMarks. At the pinned TrureTuring revision, MinimumAt 9 55 supplies integer attainment, a universal real lower bound and integrality at equality.",
+      "hypotheses": "The hypotheses are exactly normalization, feasibility and global minimality in the respective class.",
+      "nonvacuity": "Theorem 1 gives the common length 55 and an integer ruler realizing it.",
+      "quantifiers": "Both sets range over all normalized feasible tuples of exactly 10 marks. Set equality gives both inclusions for every tuple.",
+      "scope_and_credit": "This is the 10-mark part of Notik’s §10 third bullet, p. 8. The open question is recorded as posed in v1. TrureTuring’s pinned result supplies the later equality-case proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "653120da4f30e7c8086e5a6ce53bf8a3468f6e56901d3f9a6223169ac5452f06",
+  "repository": "lean4human/L4H-20261208-132327-9040-NotikShortestRealGolombRulersEightToTen",
+  "reviewer_operation": "site-review-AijRghELe5-V_A5AUWK5XlvBiLx4tZ1gu39q9Odc8Yk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The third bullet asks for all global minimizers at the three sizes. Definition 1 and the integer definition are fully represented by the two ruler predicates. Membership in a minimizer set combines feasibility with a weak universal length comparison, so all ties are kept. The three equalities compare the whole sets after casting and allow either orientation. Theorem 1 fixes the minimum lengths and witnesses, and Theorem 2 gives the earlier equality classification through seven marks. The requested equality cases at eight, nine and ten are the extra content registered here.",
+  "source_digest": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6",
+  "target_id": "proposition"
+}
