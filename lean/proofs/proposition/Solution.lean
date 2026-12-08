@@ -1,4 +1,4 @@
--- trureturing-ref: 6a8f937d37846efcc7c664305f7b5038f5239c57
+-- trureturing-ref: 0b2406d0737e84908b560f6e12e77ba6505184bd
 import Target
 import D5.S3.Combinatorics.Golomb.NotikMinimizers
 
