@@ -24,6 +24,30 @@
           "value": "这一结论刻画这三种规模下的全部实数最优尺，确定允许实数刻度是否会增加最优尺。"
         }
       },
+      "review": {
+        "boundary_cases": "The bounds permit equality at separation 1 and permit ties in length. Reflection keeps the first mark at zero and preserves all distances up to relabelling.",
+        "correspondence": {
+          "conclusion": "For each of eight, nine and ten marks, the real minimizer set equals the image of the integer minimizer set.",
+          "correspondence": "The frozen English manuscript, production Chinese translation and Target.lean express the same sets and both inclusions. Three conjuncts at k = 7, 8 and 9 give the three mark counts.",
+          "definitions": "Definition 1 and the preceding integer definition on p. 1 specify the two ruler classes. The normalized first mark makes the last mark the length. Sets of normalized integer marks have unique increasing enumerations.",
+          "hypotheses": "Real rulers have unit lower bounds on distances and their pairwise separation. Integer rulers are strictly increasing and have pairwise distinct differences. Minimization uses all feasible rulers of the same size within each class.",
+          "reviewer": "site-review-AijRghELe5-V_A5AUWK5XlvBiLx4tZ1gu39q9Odc8Yk",
+          "scope": "The source question concerns global equality cases at the three stated sizes. The source also poses minimum-length questions across sizes and separate difference-order chamber questions.",
+          "source_statement": "Esther Notik, arXiv:2611.22656v1, §10, third bullet, printed and PDF p. 8. Uniqueness for n = 8, 9, 10: are the shortest real rulers again exactly the optimal integer rulers? The proofs of Theorem 1 give only the length."
+        },
+        "dependencies": "The frozen target imports Mathlib.Basic.Real.Basic, Mathlib.Data.Set.Operations and Mathlib.Order.Fin.Basic. Notik’s Definition 1 and Theorem 1 establish the source definitions and known lengths. The separate proof imports D5.S3.Combinatorics.Golomb.NotikMinimizers at the fixed upstream revision.",
+        "domains": "The mark index is Fin (k + 1). Coordinates are ℝ and ℤ. The pair tests use increasing index pairs, and the image maps each integer coordinate into ℝ.",
+        "evidence": {
+          "audit_sha256": "d60869f14958e917986a85520ee056307cfd81d9618bdc6b69f6ee32188137f0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "653120da4f30e7c8086e5a6ce53bf8a3468f6e56901d3f9a6223169ac5452f06"
+        },
+        "nonvacuity": "Theorem 1 provides integer witnesses attaining 34, 44 and 55, and its universal real lower bounds also establish integer optimality at those same values.",
+        "preparer": "site-publication-e75998ac14d3dd45c3fda19a407e571a2c7a563a",
+        "reviewer": "site-review-AijRghELe5-V_A5AUWK5XlvBiLx4tZ1gu39q9Odc8Yk",
+        "source_sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6",
+        "target_digest": "12b25a36bfc89c502f652e0e3c668c3c1217bd38789f7c5fbc65cf444a8d1fe7"
+      },
       "source": {
         "authors": [
           "Esther Notik"
@@ -34,7 +58,7 @@
         "revision": "e75998ac14d3dd45c3fda19a407e571a2c7a563a",
         "sha256": "8567e7def973933311028e1b895906f78dc9ebb6eaece93a5c997435f5df75b6"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "12b25a36bfc89c502f652e0e3c668c3c1217bd38789f7c5fbc65cf444a8d1fe7"
     }
   }
